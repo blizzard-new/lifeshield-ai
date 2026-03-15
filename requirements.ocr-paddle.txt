@@ -1,0 +1,6 @@
+# Optional OCR dependencies (Paddle engine)
+# Install only when you explicitly need OCR_ENGINE=paddle.
+# Recommended Python versions: 3.11, 3.12
+
+paddleocr==2.7.3
+paddlepaddle==2.6.2

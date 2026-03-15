@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeShield Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="popup-body">
+    <main class="panel popup-panel">
+      <header class="panel-header">
+        <p class="eyebrow">LifeShield</p>
+        <h1>Assistant</h1>
+      </header>
+
+      <section class="card compact">
+        <p class="label">Backend</p>
+        <p id="backend-status" class="status neutral">Checking...</p>
+      </section>
+
+      <section class="button-row">
+        <button id="btn-analyze" class="btn primary">Analyze Current Page</button>
+        <button id="btn-open-panel" class="btn secondary">Open Side Panel</button>
+      </section>
+
+      <section class="card compact">
+        <p class="label">Last Result</p>
+        <p id="last-summary" class="muted">No analysis yet.</p>
+        <p id="last-meta" class="tiny"></p>
+      </section>
+
+      <section class="card compact">
+        <p class="label">Shortcut Tips</p>
+        <p class="tiny">
+          Configure keyboard shortcuts at
+          <strong>chrome://extensions/shortcuts</strong>.
+        </p>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

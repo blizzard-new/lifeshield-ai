@@ -1,0 +1,106 @@
+{
+  "version": "rules-v1",
+  "rules": [
+    {
+      "id": "rule_transfer_and_otp",
+      "name": "Transfer + OTP high-risk combo",
+      "priority": 300,
+      "cooldown_sec": 30,
+      "exclusive_group": "primary_risk",
+      "override": false,
+      "conditions": {
+        "all_pattern_ids": ["conv_transfer_request", "re_otp_request"],
+        "min_pattern_hit_count": 2
+      },
+      "action": {
+        "risk_score_delta": 35,
+        "labels": ["scam"],
+        "reasons": ["Transfer request and OTP request appear together."],
+        "recommended_actions": [
+          "Stop interaction and do not transfer funds.",
+          "Do not share OTP/password.",
+          "Call 165 anti-fraud hotline for verification."
+        ]
+      }
+    },
+    {
+      "id": "rule_guaranteed_profit",
+      "name": "Guaranteed-profit investment risk",
+      "priority": 220,
+      "cooldown_sec": 60,
+      "exclusive_group": "primary_risk",
+      "override": false,
+      "conditions": {
+        "any_pattern_ids": ["kw_guaranteed_profit"],
+        "min_pattern_hit_count": 1
+      },
+      "action": {
+        "risk_score_delta": 24,
+        "labels": ["suspicious"],
+        "reasons": ["Detected guaranteed-profit language."],
+        "recommended_actions": [
+          "Do not trust guaranteed returns.",
+          "Check license and public records before investing."
+        ]
+      }
+    },
+    {
+      "id": "rule_url_shortener",
+      "name": "Suspicious short-link usage",
+      "priority": 180,
+      "cooldown_sec": 20,
+      "exclusive_group": "url_risk",
+      "override": false,
+      "conditions": {
+        "any_pattern_ids": ["url_shortener"],
+        "min_pattern_hit_count": 1
+      },
+      "action": {
+        "risk_score_delta": 12,
+        "labels": ["suspicious"],
+        "reasons": ["Short-link detected; true destination is obscured."],
+        "recommended_actions": ["Do not click unknown short links."]
+      }
+    },
+    {
+      "id": "rule_behavior_escalation",
+      "name": "Behavior escalation trigger",
+      "priority": 260,
+      "cooldown_sec": 15,
+      "exclusive_group": "behavior_risk",
+      "override": false,
+      "conditions": {
+        "feature_thresholds": [
+          { "path": "behavior.transfer_otp_count_window", "op": ">=", "value": 2 }
+        ]
+      },
+      "action": {
+        "risk_score_delta": 20,
+        "labels": ["scam"],
+        "reasons": ["Repeated transfer/OTP behavior in short window."],
+        "recommended_actions": ["Escalate to manual review or block sender."]
+      }
+    },
+    {
+      "id": "rule_override_safe_official",
+      "name": "Official source safe override",
+      "priority": 500,
+      "cooldown_sec": 0,
+      "exclusive_group": "primary_risk",
+      "override": true,
+      "conditions": {
+        "feature_thresholds": [
+          { "path": "features.url.official_domain", "op": "eq", "value": true },
+          { "path": "features.conv.transfer_request_count", "op": "eq", "value": 0 },
+          { "path": "features.conv.otp_request_count", "op": "eq", "value": 0 }
+        ]
+      },
+      "action": {
+        "risk_score_delta": -20,
+        "labels": ["safe"],
+        "reasons": ["Official domain and no direct transfer/OTP request."],
+        "recommended_actions": ["Continue to verify source identity before sharing sensitive data."]
+      }
+    }
+  ]
+}

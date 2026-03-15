@@ -1,0 +1,5 @@
+# Optional memory backend dependencies (ChromaDB)
+# Install only when you need MEMORY_BACKEND=chroma.
+# Recommended Python versions: 3.11, 3.12
+
+chromadb>=0.5,<0.6

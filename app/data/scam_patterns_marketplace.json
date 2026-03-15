@@ -1,0 +1,163 @@
+{
+  "version": "marketplace-scam-v1",
+  "risk_type": "shopping_scam",
+  "score_cap": 1.0,
+  "patterns": [
+    {
+      "id": "move_off_platform",
+      "label": "Ask to move off platform",
+      "weight": 0.14,
+      "keywords": [
+        "add me on line",
+        "add me on telegram",
+        "contact me on whatsapp",
+        "move to private chat",
+        "\u52a0line",
+        "\u52a0\u8cf4",
+        "\u8f49\u79c1\u8a0a",
+        "\u79c1\u804a",
+        "\u79c1\u8a0a\u6211",
+        "\u79c1\u6211"
+      ],
+      "regex": [
+        "(?:line|telegram|whatsapp|wechat|discord)\\s*(?:id|account)?"
+      ]
+    },
+    {
+      "id": "cannot_use_platform_payment",
+      "label": "Cannot use platform payment",
+      "weight": 0.14,
+      "keywords": [
+        "cannot use platform payment",
+        "can't use platform payment",
+        "platform payment unavailable",
+        "platform payment failed",
+        "\u7121\u6cd5\u4f7f\u7528\u5e73\u53f0\u652f\u4ed8",
+        "\u5e73\u53f0\u4e0d\u80fd\u4ed8\u6b3e",
+        "\u5e73\u53f0\u4ed8\u6b3e\u58de\u4e86"
+      ]
+    },
+    {
+      "id": "third_party_payment_service",
+      "label": "Use third-party payment service",
+      "weight": 0.12,
+      "keywords": [
+        "use third-party payment",
+        "pay via third-party service",
+        "external escrow",
+        "send by paypal",
+        "pay with wise",
+        "\u7b2c\u4e09\u65b9\u652f\u4ed8",
+        "\u7528\u7b2c\u4e09\u65b9\u4ed8\u6b3e",
+        "\u4ee3\u6536\u4ee3\u4ed8",
+        "\u64d4\u4fdd\u4ea4\u6613"
+      ],
+      "url_contains": [
+        "paypal.me",
+        "wise.com",
+        "payoneer.com",
+        "revolut.com"
+      ]
+    },
+    {
+      "id": "buyer_arranges_courier_driver_pickup",
+      "label": "Buyer arranges courier/driver pickup",
+      "weight": 0.12,
+      "keywords": [
+        "buyer will arrange courier",
+        "buyer arranges pickup driver",
+        "driver will pick up",
+        "courier pickup arranged",
+        "lalamove pickup",
+        "\u8cb7\u5bb6\u5e6b\u4f60\u5b89\u6392\u53f8\u6a5f",
+        "\u53f8\u6a5f\u4e0a\u9580\u53d6\u8ca8",
+        "\u8cb7\u5bb6\u5b89\u6392\u5feb\u905e",
+        "\u4ee3\u99d5\u53d6\u8ca8"
+      ],
+      "regex": [
+        "(?:courier|driver).{0,20}(?:pick\\s*up|pickup)"
+      ]
+    },
+    {
+      "id": "asks_seller_fill_form",
+      "label": "Asks seller to fill a form",
+      "weight": 0.12,
+      "keywords": [
+        "fill this form",
+        "complete shipping form",
+        "seller verification form",
+        "confirm order form",
+        "\u8acb\u586b\u8868\u55ae",
+        "\u586b\u5beb\u8cc7\u6599\u8868",
+        "\u586b\u5beb\u51fa\u8ca8\u55ae",
+        "\u5be6\u540d\u8a8d\u8b49\u8868"
+      ],
+      "url_contains": [
+        "forms.gle",
+        "docs.google.com/forms",
+        "typeform.com",
+        "jotform.com"
+      ]
+    },
+    {
+      "id": "asks_sensitive_info",
+      "label": "Asks for bank/card/OTP/personal info",
+      "weight": 0.18,
+      "keywords": [
+        "bank account",
+        "card number",
+        "credit card",
+        "debit card",
+        "cvv",
+        "otp",
+        "one-time password",
+        "verification code",
+        "id number",
+        "personal information",
+        "\u9280\u884c\u5e33\u865f",
+        "\u5361\u865f",
+        "\u4fe1\u7528\u5361",
+        "\u80cc\u9762\u4e09\u78bc",
+        "\u9a57\u8b49\u78bc",
+        "\u4e00\u6b21\u6027\u5bc6\u78bc",
+        "\u8eab\u5206\u8b49",
+        "\u500b\u4eba\u8cc7\u6599",
+        "\u500b\u8cc7"
+      ],
+      "regex": [
+        "(?:otp|one[-\\s]?time\\s*password|cvv|verification\\s*code)"
+      ]
+    },
+    {
+      "id": "newly_created_social_account",
+      "label": "Newly created social account",
+      "weight": 0.08,
+      "keywords": [
+        "newly created account",
+        "just created this account",
+        "new ig account",
+        "new social account",
+        "\u65b0\u5275\u5e33\u865f",
+        "\u525b\u5275\u5e33\u865f",
+        "\u65b0\u8a3b\u518a\u5e33\u865f",
+        "\u65b0\u5efa\u5e33\u865f"
+      ],
+      "regex": [
+        "(?:new|just\\s+created).{0,20}(?:account|ig|instagram|facebook)"
+      ]
+    },
+    {
+      "id": "repetitive_private_me_comment",
+      "label": "Repetitive comment pattern like \u79c1\u6211",
+      "weight": 0.1,
+      "keywords": [
+        "\u79c1\u6211",
+        "pm me"
+      ],
+      "regex": [
+        "(?:\\u79c1\\u6211[\\s,;.!?]*){2,}",
+        "(?:\\bpm\\s*me\\b[\\s,;.!?]*){2,}"
+      ]
+    }
+  ]
+}

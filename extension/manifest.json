@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "LifeShield Assistant",
+  "description": "Analyze current pages for scam risk and show insights in a side panel.",
+  "version": "0.1.0",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "LifeShield Assistant"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "commands": {
+    "analyze-current-page": {
+      "description": "Analyze current page with LifeShield"
+    },
+    "open-lifeshield-panel": {
+      "description": "Open LifeShield side panel"
+    }
+  }
+}

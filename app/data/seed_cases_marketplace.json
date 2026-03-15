@@ -1,0 +1,53 @@
+{
+  "version": "marketplace-seed-cases-v1",
+  "cases": [
+    {
+      "id": "mkp_offplatform_payment_01",
+      "risk_type": "shopping",
+      "title": "買家要求移到 LINE 並改用外部付款連結",
+      "pattern": "off_platform + third_party_payment",
+      "snippet": "對方表示平台付款壞掉，要求加 LINE 後傳第三方付款網址。",
+      "advice": "堅持留在平台內交易，不點外部付款連結。"
+    },
+    {
+      "id": "mkp_driver_pickup_form_02",
+      "risk_type": "shopping",
+      "title": "司機代取貨並要求賣家填寫驗證表單",
+      "pattern": "driver_pickup + external_form",
+      "snippet": "買家稱已安排司機取貨，請賣家填表提供姓名、帳號與驗證碼。",
+      "advice": "拒絕外部表單與個資提供，改用平台官方物流流程。"
+    },
+    {
+      "id": "mkp_fake_escrow_03",
+      "risk_type": "shopping",
+      "title": "假擔保交易頁面引導輸入信用卡資訊",
+      "pattern": "fake_escrow + card_data_request",
+      "snippet": "訊息聲稱平台擔保付款，但連到陌生網站要求卡號與 CVV。",
+      "advice": "不要在陌生頁面輸入卡片資訊，改從官方 App/網站操作。"
+    },
+    {
+      "id": "scam_short_url_04",
+      "risk_type": "scam",
+      "title": "短網址遮蔽目的地並要求立即付款",
+      "pattern": "short_url + urgency",
+      "snippet": "對方傳 bit.ly 短連結，強調限時處理與立即付款。",
+      "advice": "先展開短網址確認網域，再由官方客服驗證。"
+    },
+    {
+      "id": "scam_otp_05",
+      "risk_type": "scam",
+      "title": "客服名義索取 OTP 與銀行帳號",
+      "pattern": "impersonation + otp_request",
+      "snippet": "對方自稱平台客服，要求提供 OTP 才能完成交易。",
+      "advice": "任何人索取 OTP 都應視為高風險，立即中止對話。"
+    },
+    {
+      "id": "investment_sns_06",
+      "risk_type": "investment",
+      "title": "新建立社群帳號引導投資群",
+      "pattern": "new_social_account + investment_group",
+      "snippet": "新帳號主動私訊，邀請加入投資群並承諾高報酬。",
+      "advice": "不要加入不明投資群，先查核公司與執照資訊。"
+    }
+  ]
+}

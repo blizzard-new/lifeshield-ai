@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Noto Sans TC", "Plus Jakarta Sans", "Segoe UI", sans-serif;
+  background: #f7f3ec;
+  color: #3d3934;
+  line-height: 1.65;
+}
+
+textarea,
+input,
+button {
+  font: inherit;
+}
+
+@layer components {
+  .warm-card {
+    @apply rounded-3xl border border-stone-200 bg-white/80 backdrop-blur-sm shadow-[0_10px_30px_rgba(60,40,20,0.08)];
+  }
+
+  .warm-card-subtle {
+    @apply rounded-2xl border border-stone-200/80 bg-[#FAF7F2];
+  }
+}

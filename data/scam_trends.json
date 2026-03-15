@@ -1,0 +1,182 @@
+[
+  {
+    "id": "trend-001",
+    "title": "投資群保證獲利與老師帶單",
+    "summary": "常以高報酬、限時名額吸引用戶，先要求小額入金再逐步加碼，最後無法出金。",
+    "keywords": ["保證獲利", "老師帶單", "投資群", "入金", "穩賺", "VIP", "代操", "限時名額"],
+    "category": "investment",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.fsc.gov.tw/"],
+    "updated_at": "2026-02-20"
+  },
+  {
+    "id": "trend-002",
+    "title": "假客服取消分期付款",
+    "summary": "詐騙者冒充電商客服，稱設定錯誤需操作 ATM 或網銀解除分期，實為轉帳詐騙。",
+    "keywords": ["客服", "分期付款", "解除分期", "ATM", "網銀", "操作", "錯誤設定", "退款"],
+    "category": "social",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.npa.gov.tw/"],
+    "updated_at": "2026-02-21"
+  },
+  {
+    "id": "trend-003",
+    "title": "物流簡訊釣魚連結",
+    "summary": "以包裹未送達、地址錯誤誘導點擊連結，要求登入或填卡號資料。",
+    "keywords": ["包裹", "物流", "簡訊", "連結", "地址錯誤", "補件", "登入", "卡號"],
+    "category": "phishing",
+    "source_links": ["https://www.npa.gov.tw/", "https://www.mygopen.com/"],
+    "updated_at": "2026-02-22"
+  },
+  {
+    "id": "trend-004",
+    "title": "交友轉投資平台",
+    "summary": "先建立感情信任，再推薦虛假投資平台，誘導多次入金後失聯。",
+    "keywords": ["交友", "感情", "投資平台", "帶你賺", "入金", "出金失敗", "海外", "戀愛"],
+    "category": "dating",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.mjib.gov.tw/"],
+    "updated_at": "2026-02-23"
+  },
+  {
+    "id": "trend-005",
+    "title": "高薪在家工作先繳保證金",
+    "summary": "以輕鬆高薪吸引求職者，要求先付保證金、教育費或器材費。",
+    "keywords": ["高薪", "在家工作", "保證金", "教育訓練", "器材費", "兼職", "立即上工", "代購"],
+    "category": "job",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.mol.gov.tw/"],
+    "updated_at": "2026-02-19"
+  },
+  {
+    "id": "trend-006",
+    "title": "假抽獎中獎先付稅金",
+    "summary": "通知中獎後要求先繳稅金、手續費或保證金，實際無任何獎項。",
+    "keywords": ["中獎", "抽獎", "稅金", "手續費", "保證金", "領獎", "活動", "先匯款"],
+    "category": "other",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.cofacts.tw/"],
+    "updated_at": "2026-02-18"
+  },
+  {
+    "id": "trend-007",
+    "title": "假購物平台低價限時",
+    "summary": "利用低價搶購吸引用戶下單，付款後不出貨或要求二次付款。",
+    "keywords": ["低價", "限時", "搶購", "下單", "不出貨", "二次付款", "購物", "賣場"],
+    "category": "other",
+    "source_links": ["https://www.npa.gov.tw/", "https://www.mygopen.com/"],
+    "updated_at": "2026-02-17"
+  },
+  {
+    "id": "trend-008",
+    "title": "假貸款先繳開辦費",
+    "summary": "宣稱低利快速放款，要求先付開辦費、保證金或刷流水。",
+    "keywords": ["貸款", "低利", "快速核准", "開辦費", "保證金", "流水", "撥款", "信用"],
+    "category": "other",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.fsc.gov.tw/"],
+    "updated_at": "2026-02-16"
+  },
+  {
+    "id": "trend-009",
+    "title": "假政府補助申請連結",
+    "summary": "冒用政府名義發補助訊息，要求填個資、OTP 或銀行資料。",
+    "keywords": ["補助", "政府", "申請", "連結", "個資", "OTP", "銀行資料", "核發"],
+    "category": "phishing",
+    "source_links": ["https://www.npa.gov.tw/", "https://www.cofacts.tw/"],
+    "updated_at": "2026-02-22"
+  },
+  {
+    "id": "trend-010",
+    "title": "假銀行風控要求驗證",
+    "summary": "假冒銀行通知異常交易，誘導點擊連結登入並輸入驗證碼。",
+    "keywords": ["銀行", "異常交易", "風控", "驗證", "登入", "驗證碼", "凍結", "解除"],
+    "category": "phishing",
+    "source_links": ["https://www.fsc.gov.tw/", "https://www.bot.com.tw/"],
+    "updated_at": "2026-02-23"
+  },
+  {
+    "id": "trend-011",
+    "title": "假親友借錢與帳號被盜",
+    "summary": "盜用社群或通訊帳號冒充親友，急迫借款並要求立即轉帳。",
+    "keywords": ["親友", "借錢", "急用", "帳號被盜", "立即轉帳", "line", "messenger", "代墊"],
+    "category": "social",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.npa.gov.tw/"],
+    "updated_at": "2026-02-21"
+  },
+  {
+    "id": "trend-012",
+    "title": "假幣商與虛擬資產保本",
+    "summary": "以保本、高收益吸引用戶購買虛擬資產，要求轉入私人錢包地址。",
+    "keywords": ["虛擬資產", "保本", "高收益", "幣商", "錢包地址", "USDT", "交易所", "私下轉帳"],
+    "category": "investment",
+    "source_links": ["https://www.fsc.gov.tw/", "https://165.npa.gov.tw/#/"],
+    "updated_at": "2026-02-24"
+  },
+  {
+    "id": "trend-013",
+    "title": "假冒檢警監管帳戶",
+    "summary": "冒用檢警名義稱涉案，要求將資金轉入監管帳戶配合調查。",
+    "keywords": ["檢警", "監管帳戶", "涉案", "偵查", "資金清查", "保全", "交付", "機密"],
+    "category": "social",
+    "source_links": ["https://www.mjib.gov.tw/", "https://165.npa.gov.tw/#/"],
+    "updated_at": "2026-02-20"
+  },
+  {
+    "id": "trend-014",
+    "title": "假公益捐款連結",
+    "summary": "利用災害或社會事件引發同情，提供假捐款頁面蒐集卡號與個資。",
+    "keywords": ["捐款", "公益", "災害", "急難", "連結", "信用卡", "個資", "善款"],
+    "category": "phishing",
+    "source_links": ["https://www.npa.gov.tw/", "https://www.cofacts.tw/"],
+    "updated_at": "2026-02-14"
+  },
+  {
+    "id": "trend-015",
+    "title": "假演唱會票券轉賣",
+    "summary": "在社群宣稱有熱門票券，要求先匯款保留，收款後封鎖失聯。",
+    "keywords": ["票券", "演唱會", "轉賣", "保留", "先匯款", "社群", "限量", "封鎖"],
+    "category": "other",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.mygopen.com/"],
+    "updated_at": "2026-02-13"
+  },
+  {
+    "id": "trend-016",
+    "title": "假投票活動要求授權",
+    "summary": "透過投票連結要求登入授權社群帳號，進而盜帳號擴散詐騙。",
+    "keywords": ["投票", "授權", "社群帳號", "登入", "連結", "幫忙按讚", "盜帳號", "驗證"],
+    "category": "phishing",
+    "source_links": ["https://www.npa.gov.tw/", "https://www.cofacts.tw/"],
+    "updated_at": "2026-02-12"
+  },
+  {
+    "id": "trend-017",
+    "title": "假海外工作高薪招募",
+    "summary": "標榜高薪海外職缺，實際涉及人口販運或非法工作風險。",
+    "keywords": ["海外工作", "高薪", "包吃住", "免經驗", "護照", "保證金", "快速出境", "招募"],
+    "category": "job",
+    "source_links": ["https://www.npa.gov.tw/", "https://www.mol.gov.tw/"],
+    "updated_at": "2026-02-18"
+  },
+  {
+    "id": "trend-018",
+    "title": "假客服要求共享螢幕",
+    "summary": "誘導安裝遠端軟體或共享螢幕，趁機竊取網銀與 OTP。",
+    "keywords": ["共享螢幕", "遠端", "客服", "操作教學", "OTP", "網銀", "安裝軟體", "協助"],
+    "category": "phishing",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.fsc.gov.tw/"],
+    "updated_at": "2026-02-24"
+  },
+  {
+    "id": "trend-019",
+    "title": "假愛情包裹卡關",
+    "summary": "交友對象稱寄送禮物卡在海關，要求支付清關費或保證金。",
+    "keywords": ["包裹卡關", "清關費", "保證金", "交友", "禮物", "海關", "手續費", "海外戀人"],
+    "category": "dating",
+    "source_links": ["https://165.npa.gov.tw/#/", "https://www.mjib.gov.tw/"],
+    "updated_at": "2026-02-15"
+  },
+  {
+    "id": "trend-020",
+    "title": "假稅務通知補件",
+    "summary": "以報稅補件為由傳送釣魚連結，要求登入後填寫身分與銀行資訊。",
+    "keywords": ["稅務", "補件", "報稅", "通知", "連結", "登入", "身分證", "銀行資訊"],
+    "category": "phishing",
+    "source_links": ["https://www.mof.gov.tw/", "https://www.npa.gov.tw/"],
+    "updated_at": "2026-02-21"
+  }
+]

@@ -1,0 +1,462 @@
+﻿[
+    {
+        "title":  "喝鹽水可以預防新冠肺炎",
+        "summary":  "查核指出喝鹽水無法預防或治療新冠肺炎，仍應以疫苗與正規防疫措施為主。",
+        "url":  "https://cofacts.tw/article/3v1a9d2f8t4e",
+        "tags":  [
+                     "疫情",
+                     "健康",
+                     "錯誤訊息"
+                 ]
+    },
+    {
+        "title":  "蒜頭水可在24小時內殺死流感病毒",
+        "summary":  "目前無可靠醫學證據支持蒜頭水可快速殺死流感病毒，誤信可能延誤就醫。",
+        "url":  "https://cofacts.tw/article/2q8k0m7z4n5p",
+        "tags":  [
+                     "流感",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "把口罩噴酒精就能重複使用多次",
+        "summary":  "醫療與防疫單位提醒口罩經酒精處理後過濾效果可能下降，不建議此作法。",
+        "url":  "https://cofacts.tw/article/8m2s1p6w3d0k",
+        "tags":  [
+                     "口罩",
+                     "防疫"
+                 ]
+    },
+    {
+        "title":  "超音波驅蚊App可以防登革熱",
+        "summary":  "手機發聲或超音波App無法有效防蚊，仍應使用環境清除積水與防蚊措施。",
+        "url":  "https://cofacts.tw/article/7d4f2k9r5m1c",
+        "tags":  [
+                     "登革熱",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "喝熱水到50度以上可殺死體內病毒",
+        "summary":  "體溫與內臟無法以喝熱水方式達到消毒效果，過燙飲品反而可能傷害食道。",
+        "url":  "https://cofacts.tw/article/6k1b9r4w2s7q",
+        "tags":  [
+                     "病毒",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "疫苗含有追蹤晶片會被遠端控制",
+        "summary":  "公開成分與審查資料未顯示所謂追蹤晶片，該說法屬常見陰謀論。",
+        "url":  "https://cofacts.tw/article/4p3n7d8k1m6r",
+        "tags":  [
+                     "疫苗",
+                     "陰謀論"
+                 ]
+    },
+    {
+        "title":  "吃維他命C高劑量可完全避免確診",
+        "summary":  "維生素補充不能取代疫苗與醫療建議，過量攝取也可能造成副作用。",
+        "url":  "https://cofacts.tw/article/5s0m2q8d1k7p",
+        "tags":  [
+                     "營養",
+                     "疫情"
+                 ]
+    },
+    {
+        "title":  "漂白水加熱後吸入可清肺殺菌",
+        "summary":  "此作法有中毒與呼吸道灼傷風險，衛教資訊明確反對。",
+        "url":  "https://cofacts.tw/article/9r6k3m1p8d2s",
+        "tags":  [
+                     "化學品",
+                     "健康風險"
+                 ]
+    },
+    {
+        "title":  "地震雲可以精準預測地震時間",
+        "summary":  "氣象與地震研究機構表示目前無法以雲形精準預測地震發生時點。",
+        "url":  "https://cofacts.tw/article/1m8d4s6k2p9q",
+        "tags":  [
+                     "地震",
+                     "科學"
+                 ]
+    },
+    {
+        "title":  "颱風天把窗戶開一條縫可降低爆窗",
+        "summary":  "防災建議指出強風時開窗可能增加風壓與危險，不應以此作為標準作法。",
+        "url":  "https://cofacts.tw/article/2d7q1k5m8s4p",
+        "tags":  [
+                     "颱風",
+                     "防災"
+                 ]
+    },
+    {
+        "title":  "所有停車新制改為路邊都可檢舉",
+        "summary":  "交通規定需以正式公告為準，網傳版本常混雜舊法與錯誤條文。",
+        "url":  "https://cofacts.tw/article/3k6m2p9d1s8r",
+        "tags":  [
+                     "交通",
+                     "法規"
+                 ]
+    },
+    {
+        "title":  "健保卡不換新卡就會停用",
+        "summary":  "健保相關通知通常透過官方管道發布，鏈接訊息要求立即點擊多為詐騙。",
+        "url":  "https://cofacts.tw/article/4d9s1k7m3p6q",
+        "tags":  [
+                     "健保",
+                     "釣魚"
+                 ]
+    },
+    {
+        "title":  "國稅局改用社群私訊催繳稅款",
+        "summary":  "稅務機關不會以不明私訊附連結要求填資料，應透過官方網站查證。",
+        "url":  "https://cofacts.tw/article/5m3q8d2k7s1p",
+        "tags":  [
+                     "稅務",
+                     "釣魚"
+                 ]
+    },
+    {
+        "title":  "超商領補助只要先輸入信用卡驗證",
+        "summary":  "補助申請需經官方流程，要求先填卡號與OTP屬高風險詐騙手法。",
+        "url":  "https://cofacts.tw/article/6p1k4s9d3m7q",
+        "tags":  [
+                     "補助",
+                     "詐騙"
+                 ]
+    },
+    {
+        "title":  "學校全面改成線上上課從下週開始",
+        "summary":  "教育政策需以教育部與學校正式公告為準，轉傳截圖常為舊聞。",
+        "url":  "https://cofacts.tw/article/7s2d6m1k8p4q",
+        "tags":  [
+                     "教育",
+                     "政策"
+                 ]
+    },
+    {
+        "title":  "喝醋可以讓血管立刻變乾淨",
+        "summary":  "醫療專家指出喝醋無法立即清除血管阻塞，心血管疾病需正規診療。",
+        "url":  "https://cofacts.tw/article/8q4m1p7d2k6s",
+        "tags":  [
+                     "心血管",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "香蕉和優格一起吃會中毒",
+        "summary":  "一般飲食搭配下無此毒性證據，網傳說法多為錯誤健康迷思。",
+        "url":  "https://cofacts.tw/article/9k7s3d1m4p8q",
+        "tags":  [
+                     "飲食",
+                     "迷思"
+                 ]
+    },
+    {
+        "title":  "電鍋蒸口罩可恢復醫療級防護",
+        "summary":  "反覆加熱會破壞口罩材質，無法回到原始醫療防護規格。",
+        "url":  "https://cofacts.tw/article/1q5d8k2m7p3s",
+        "tags":  [
+                     "口罩",
+                     "防護"
+                 ]
+    },
+    {
+        "title":  "手機基地台會直接散播病毒",
+        "summary":  "病毒傳播與電磁訊號無直接關聯，該說法缺乏科學證據。",
+        "url":  "https://cofacts.tw/article/2m9p4s1d6k7q",
+        "tags":  [
+                     "科技",
+                     "疫情"
+                 ]
+    },
+    {
+        "title":  "把洋蔥放床邊能吸走病毒",
+        "summary":  "洋蔥無法吸附或清除病毒，室內防疫仍應重視通風與清潔。",
+        "url":  "https://cofacts.tw/article/3s1k7q4m2d9p",
+        "tags":  [
+                     "偏方",
+                     "疫情"
+                 ]
+    },
+    {
+        "title":  "喝檸檬蘇打水可讓癌細胞消失",
+        "summary":  "目前無臨床證據支持此說法，癌症治療須依醫囑進行。",
+        "url":  "https://cofacts.tw/article/4k2p6d8s1m7q",
+        "tags":  [
+                     "癌症",
+                     "錯誤醫療"
+                 ]
+    },
+    {
+        "title":  "政府宣布本月起全面停電輪供",
+        "summary":  "能源調度資訊以主管機關公告為準，社群傳言常拼貼舊圖。",
+        "url":  "https://cofacts.tw/article/5q8s1m3d7k2p",
+        "tags":  [
+                     "能源",
+                     "政策"
+                 ]
+    },
+    {
+        "title":  "銀行將凍結所有未回覆簡訊帳戶",
+        "summary":  "金融機構不會以不明簡訊連結要求即時驗證，應直接聯繫銀行客服。",
+        "url":  "https://cofacts.tw/article/6d3k9p1s4m8q",
+        "tags":  [
+                     "銀行",
+                     "釣魚"
+                 ]
+    },
+    {
+        "title":  "警方165專線改成新的境外電話",
+        "summary":  "165反詐騙專線屬固定官方號碼，轉傳新號碼多為假訊息。",
+        "url":  "https://cofacts.tw/article/7m4q2d8k1s6p",
+        "tags":  [
+                     "反詐騙",
+                     "公共資訊"
+                 ]
+    },
+    {
+        "title":  "加油站今日午夜後全面停止營業",
+        "summary":  "民生供應異動會由主管機關與業者正式公告，謠言常引發搶購。",
+        "url":  "https://cofacts.tw/article/8p6s3k1d9m2q",
+        "tags":  [
+                     "民生",
+                     "謠言"
+                 ]
+    },
+    {
+        "title":  "自來水加入氯會導致急性中毒",
+        "summary":  "自來水消毒濃度有法規標準，網傳把正常消毒描述成中毒不正確。",
+        "url":  "https://cofacts.tw/article/9d1m5q7k3s8p",
+        "tags":  [
+                     "自來水",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "捷運站全面實施人臉收費系統",
+        "summary":  "重大票務制度需正式公告，未經證實的截圖與語音不應視為真。",
+        "url":  "https://cofacts.tw/article/1s7p2m4d8k6q",
+        "tags":  [
+                     "交通",
+                     "科技"
+                 ]
+    },
+    {
+        "title":  "快篩兩條線只要休息一天就會痊癒",
+        "summary":  "快篩陽性後仍應依醫療建議評估症狀，不能以單一偏方代替治療。",
+        "url":  "https://cofacts.tw/article/2k8d3q6m1p7s",
+        "tags":  [
+                     "快篩",
+                     "防疫"
+                 ]
+    },
+    {
+        "title":  "兒童發燒只要冰敷腳底就不用就醫",
+        "summary":  "兒童高燒可能有嚴重感染風險，需依醫囑處理不可僅靠偏方。",
+        "url":  "https://cofacts.tw/article/3p1s9k4d2m8q",
+        "tags":  [
+                     "兒童",
+                     "醫療"
+                 ]
+    },
+    {
+        "title":  "疫苗接種後一年內不可運動",
+        "summary":  "接種後短期觀察即可，長期全面禁運動並非正規醫療建議。",
+        "url":  "https://cofacts.tw/article/4m7d2p8q1s5k",
+        "tags":  [
+                     "疫苗",
+                     "運動"
+                 ]
+    },
+    {
+        "title":  "台灣明天起禁止所有國外包裹入境",
+        "summary":  "邊境措施需以官方公文與新聞稿為準，群組轉貼常為錯誤訊息。",
+        "url":  "https://cofacts.tw/article/5k3s1m9d6p4q",
+        "tags":  [
+                     "邊境",
+                     "政策"
+                 ]
+    },
+    {
+        "title":  "喝雙氧水稀釋液可消滅腸胃病菌",
+        "summary":  "雙氧水不可作為飲用消毒，誤用可能灼傷消化道。",
+        "url":  "https://cofacts.tw/article/6q2m8k4p1d7s",
+        "tags":  [
+                     "偏方",
+                     "醫療風險"
+                 ]
+    },
+    {
+        "title":  "所有ATM今夜升級將暫停三天",
+        "summary":  "金融系統維護會有正式公告時段，來源不明訊息不應輕信。",
+        "url":  "https://cofacts.tw/article/7d8p5m1q3k2s",
+        "tags":  [
+                     "ATM",
+                     "金融"
+                 ]
+    },
+    {
+        "title":  "吃木瓜籽可以排出肺部PM2.5",
+        "summary":  "人體無法以此方式排除空污顆粒，該說法缺乏醫學證據。",
+        "url":  "https://cofacts.tw/article/8m1k7s3d5q4p",
+        "tags":  [
+                     "空污",
+                     "健康迷思"
+                 ]
+    },
+    {
+        "title":  "流感疫苗會改變DNA",
+        "summary":  "常規流感疫苗作用機制不會改變人體DNA，該說法不符科學事實。",
+        "url":  "https://cofacts.tw/article/9q4d1p8m6k2s",
+        "tags":  [
+                     "流感疫苗",
+                     "錯誤訊息"
+                 ]
+    },
+    {
+        "title":  "熱檸檬加小蘇打可以逆轉糖尿病",
+        "summary":  "糖尿病需由醫師評估與治療，飲品偏方無法取代處方管理。",
+        "url":  "https://cofacts.tw/article/1d6m3k9s2p8q",
+        "tags":  [
+                     "糖尿病",
+                     "偏方"
+                 ]
+    },
+    {
+        "title":  "官方要查戶口會先傳LINE要求回傳證件",
+        "summary":  "戶政與警政不會以不明連結要求即時上傳個資，疑似詐騙。",
+        "url":  "https://cofacts.tw/article/2s5q1d7m8k3p",
+        "tags":  [
+                     "個資",
+                     "詐騙"
+                 ]
+    },
+    {
+        "title":  "全台高中職明年取消會考",
+        "summary":  "升學制度調整有完整公告流程，單一群組訊息不足採信。",
+        "url":  "https://cofacts.tw/article/3k2m8p5s1d7q",
+        "tags":  [
+                     "教育",
+                     "升學"
+                 ]
+    },
+    {
+        "title":  "免洗筷有劇毒塗層會立即致癌",
+        "summary":  "食安檢驗需看濃度與暴露量，將個案誇大成全面劇毒並不正確。",
+        "url":  "https://cofacts.tw/article/4p9d2s6k1m8q",
+        "tags":  [
+                     "食安",
+                     "錯誤資訊"
+                 ]
+    },
+    {
+        "title":  "喝咖啡可完全預防阿茲海默症",
+        "summary":  "咖啡攝取與疾病風險僅屬統計關聯，不能宣稱完全預防。",
+        "url":  "https://cofacts.tw/article/5m1q7k3d9s2p",
+        "tags":  [
+                     "失智症",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "手機夜間模式能阻擋所有藍光傷害",
+        "summary":  "夜間模式可降低部分藍光但非完全阻擋，仍需控制使用時間。",
+        "url":  "https://cofacts.tw/article/6s4p1m8k2d9q",
+        "tags":  [
+                     "科技",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "政府發放普發現金只剩今日可領",
+        "summary":  "政策性發放有正式時程，不會只靠群組連結臨時通知。",
+        "url":  "https://cofacts.tw/article/7q9k2d5m1p8s",
+        "tags":  [
+                     "政策",
+                     "詐騙"
+                 ]
+    },
+    {
+        "title":  "把發霉麵包切掉黑點就能吃",
+        "summary":  "黴菌菌絲可能已深入食物內部，不建議僅切除表面後食用。",
+        "url":  "https://cofacts.tw/article/8d3m6s1k9p2q",
+        "tags":  [
+                     "食安",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "地震前手機一定會先收到警報",
+        "summary":  "警報系統受偵測與傳輸限制，並非所有地震都能提前收到。",
+        "url":  "https://cofacts.tw/article/9p2q7m4d1k8s",
+        "tags":  [
+                     "地震",
+                     "防災"
+                 ]
+    },
+    {
+        "title":  "日食當天不關窗會吸入有毒輻射",
+        "summary":  "日食不會產生可透過窗戶吸入的毒性輻射，該說法無科學根據。",
+        "url":  "https://cofacts.tw/article/1k9s4p2m7d6q",
+        "tags":  [
+                     "天文",
+                     "科學"
+                 ]
+    },
+    {
+        "title":  "台灣事實查核中心：鹽燈可消滅室內病毒",
+        "summary":  "查核指出鹽燈無法達成空間消毒效果，主要作用為照明與裝飾。",
+        "url":  "https://tfc-taiwan.org.tw/articles/healthy-home-salt-lamp",
+        "tags":  [
+                     "事實查核",
+                     "居家"
+                 ]
+    },
+    {
+        "title":  "台灣事實查核中心：吃木炭粉可排重金屬",
+        "summary":  "查核資料指出木炭粉並非日常排毒方式，誤食反可能危害健康。",
+        "url":  "https://tfc-taiwan.org.tw/articles/charcoal-powder-detox-myth",
+        "tags":  [
+                     "事實查核",
+                     "健康"
+                 ]
+    },
+    {
+        "title":  "台灣事實查核中心：喝熱薑茶可讓病毒在喉嚨失活",
+        "summary":  "查核指出飲品溫度不足以使病毒失活，仍需依靠正確防疫。",
+        "url":  "https://tfc-taiwan.org.tw/articles/ginger-tea-virus-claim",
+        "tags":  [
+                     "事實查核",
+                     "疫情"
+                 ]
+    },
+    {
+        "title":  "台灣事實查核中心：電風扇對著門口吹可阻止蚊子進屋",
+        "summary":  "查核指出此法效果有限，防蚊仍需清除孳生源與物理阻隔。",
+        "url":  "https://tfc-taiwan.org.tw/articles/fan-mosquito-claim",
+        "tags":  [
+                     "事實查核",
+                     "登革熱"
+                 ]
+    },
+    {
+        "title":  "台灣事實查核中心：鋁箔紙包腳可降高燒",
+        "summary":  "查核指出包覆鋁箔紙並非醫療退燒方式，兒童高燒應儘速就醫。",
+        "url":  "https://tfc-taiwan.org.tw/articles/foil-fever-myth",
+        "tags":  [
+                     "事實查核",
+                     "兒童醫療"
+                 ]
+    },
+    {
+        "title":  "台灣事實查核中心：喝鹽巴檸檬水能解所有食物中毒",
+        "summary":  "查核指出食物中毒成因多元，症狀嚴重者應立即就醫。",
+        "url":  "https://tfc-taiwan.org.tw/articles/food-poisoning-salt-lemon",
+        "tags":  [
+                     "事實查核",
+                     "食安"
+                 ]
+    }
+]

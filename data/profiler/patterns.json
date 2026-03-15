@@ -1,0 +1,72 @@
+{
+  "version": "patterns-v1",
+  "patterns": [
+    {
+      "id": "kw_guaranteed_profit",
+      "name": "Guaranteed profit language",
+      "type": "keyword",
+      "category": "investment",
+      "severity": "high",
+      "weight": 24.0,
+      "keywords": ["guaranteed profit", "保證獲利", "稳赚不赔", "穩賺不賠", "no risk"],
+      "examples": ["保證獲利 30%", "100% no risk investment"],
+      "mitigation": "Do not transfer funds to personal accounts.",
+      "references": ["https://165.npa.gov.tw"]
+    },
+    {
+      "id": "re_otp_request",
+      "name": "OTP request pattern",
+      "type": "regex",
+      "category": "credential_theft",
+      "severity": "high",
+      "weight": 28.0,
+      "regex": "(?:otp|驗證碼|验证码|dynamic\\s*code|one\\s*time\\s*password)",
+      "regex_flags": "i",
+      "examples": ["請回傳 OTP", "Provide one time password"],
+      "mitigation": "Never share one-time passwords.",
+      "references": ["https://165.npa.gov.tw"]
+    },
+    {
+      "id": "url_shortener",
+      "name": "URL shortener usage",
+      "type": "url_feature",
+      "category": "url_risk",
+      "severity": "medium",
+      "weight": 12.0,
+      "feature_key": "url.has_shortener",
+      "op": "eq",
+      "value": true,
+      "examples": ["bit.ly/xxxx"],
+      "mitigation": "Open links only from official domains.",
+      "references": ["https://www.cisa.gov/news-events/news/avoiding-social-engineering-and-phishing-attacks"]
+    },
+    {
+      "id": "conv_transfer_request",
+      "name": "Transfer request in conversation",
+      "type": "conversation_feature",
+      "category": "money_request",
+      "severity": "high",
+      "weight": 20.0,
+      "feature_key": "conv.transfer_request_count",
+      "op": ">=",
+      "value": 1,
+      "examples": ["請先匯款", "transfer now"],
+      "mitigation": "Stop and verify request through official channels.",
+      "references": ["https://165.npa.gov.tw"]
+    },
+    {
+      "id": "entity_money",
+      "name": "Monetary entity evidence",
+      "type": "entity_feature",
+      "category": "entity_risk",
+      "severity": "medium",
+      "weight": 10.0,
+      "feature_key": "entity.money_amount_count",
+      "op": ">=",
+      "value": 1,
+      "examples": ["NT$ 5000"],
+      "mitigation": "Verify payment requests before acting.",
+      "references": ["https://165.npa.gov.tw"]
+    }
+  ]
+}

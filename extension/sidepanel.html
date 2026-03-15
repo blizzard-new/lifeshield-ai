@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LifeShield Side Panel</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="side-body">
+    <main class="panel side-panel">
+      <header class="panel-header">
+        <div>
+          <p class="eyebrow">LifeShield</p>
+          <h1>Risk Insights</h1>
+        </div>
+        <button id="btn-refresh" class="btn secondary btn-small">Analyze</button>
+      </header>
+
+      <section id="state-box" class="card compact">
+        <p id="state-text" class="muted">Waiting for analysis...</p>
+      </section>
+
+      <section id="result-container" class="hidden">
+        <section class="card">
+          <div class="row">
+            <span id="risk-badge" class="risk-badge neutral">LOW</span>
+            <p id="risk-score" class="score">0/100</p>
+          </div>
+          <p id="summary" class="summary">No summary.</p>
+        </section>
+
+        <section class="card">
+          <p class="label">Suspicious Reasons</p>
+          <ul id="reasons-list" class="list"></ul>
+        </section>
+
+        <section class="card">
+          <p class="label">Suggestions</p>
+          <ol id="suggestions-list" class="list"></ol>
+        </section>
+
+        <section id="ai-safety-section" class="card hidden">
+          <p class="label">AI 安全建議</p>
+          <p class="sub-label">Safe reply examples</p>
+          <ul id="safe-replies-list" class="list"></ul>
+          <p class="sub-label">Next actions</p>
+          <ol id="next-actions-list" class="list"></ol>
+          <p class="sub-label">Warning checklist</p>
+          <ul id="warning-checklist" class="list"></ul>
+        </section>
+
+        <section class="card">
+          <p class="label">Similar Scam Cases</p>
+          <ul id="cases-list" class="list"></ul>
+        </section>
+
+        <section class="card">
+          <p class="label">Raw Signals</p>
+          <pre id="signals-raw" class="raw-block"></pre>
+        </section>
+      </section>
+    </main>
+    <script src="sidepanel.js"></script>
+  </body>
+</html>

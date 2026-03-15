@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+.env*
+!.env.example
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / temp
+build/
+dist/
+tmp/
+temp/
+
+# Local data
+chroma_db/
+data/memory/
+data/chroma/
+
+# Test cache
+.pytest_cache/
+
+# Large/generated artifacts
+artifacts/
+output/
+reports/
+
+# Model / binary / dataset artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.bin
+*.pkl
+*.joblib
+*.h5
+*.npy
+*.npz
+*.csv
+*.parquet
+*.zip
+*.tar
+*.gz
+*.7z
+
+# Optional large assets
+test.jpg
+
+
+# Secrets
+data/firebase-service-account.json
+*service-account*.json
+*firebase*.json

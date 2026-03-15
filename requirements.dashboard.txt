@@ -1,0 +1,12 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+numpy==1.26.4
+requests==2.32.3
+pillow==10.4.0
+pytesseract==0.3.13
+opencv-python==4.10.0.84
+streamlit==1.39.0
+pandas==2.2.3
